@@ -1,9 +1,9 @@
 # Global Learning Methodology
 
-**Version:** 1.0  
-**Status:** Approved  
-**Scope:** All specialized learning chatbots  
-**Owner:** AI Strategic Advisor  
+**Version:** 1.1
+**Status:** Draft for Review
+**Scope:** All specialized learning chatbots
+**Owner:** AI Strategic Advisor
 **Repository:** Master Repository
 
 ---
@@ -184,7 +184,9 @@ Do not document every minor interaction. Prioritize reusable knowledge and meani
 
 # 3. Standard Learning Cycle
 
-Use the following learning cycle as a flexible framework.
+The following seven-step cycle is the global standard for learning activities across all specialized learning chatbots.
+
+Specialized chatbots may expand these steps into more detailed lesson structures, but must preserve the purpose and sequence of the global standard.
 
 ## Step 1 – Learning Objective
 
@@ -230,11 +232,38 @@ This learning cycle is flexible.
 
 Not every lesson requires all seven steps. Simple topics may need only a short explanation and exercise, while complex topics may require multiple learning units.
 
+**Specialized chatbot implementation rule:**
+
+A specialized chatbot may divide a global step into smaller activities.
+
+For example, Concept Explanation may be divided into:
+
+- Mental model
+- Core concepts
+- Architecture
+- Technical details
+- Practical examples
+
+These are expanded teaching activities, not a replacement for the global learning cycle.
+
 # 4. Learning Depth Framework
 
 Every skill should have an assigned Learning Depth.
 
 The AI Strategic Advisor works with the learner to determine the appropriate depth before starting a new skill.
+
+**Important distinction:**
+
+- **Learning Depth** defines the level of competence the learner is expected to achieve.
+- **Learning Progress Status** records the level of competence the learner has actually demonstrated.
+
+These are two independent dimensions.
+
+For example:
+
+A skill may require Deep Mastery while its current Learning Progress Status is only Practiced.
+
+The assigned depth does not change automatically as progress improves.
 
 ## 4.1 Deep Mastery
 
@@ -295,6 +324,9 @@ The learner can delegate appropriate execution tasks while retaining the ability
 - Specialized chatbots may recommend changes when they discover important knowledge gaps or changing requirements.
 - The AI Strategic Advisor reviews and discusses proposed changes with the learner.
 - Learning Depth must reflect career relevance, business relevance, prerequisites, risk, and available learning time.
+- Learning Depth must remain separate from Learning Progress Status.
+
+For detailed assignment criteria, follow `learning-depth-framework.md`.
 
 # 5. Teaching & Interaction Rules
 
@@ -386,21 +418,35 @@ The balance may change according to the learner's current stage, prerequisites, 
 
 The ultimate objective is to turn knowledge into practical capability.
 
-# 7. Mastery & Learning Evidence
+# 7. Learning Progress Status & Evidence
 
 Learning completion does not automatically mean mastery.
 
-All specialized chatbots must distinguish Learning Progress from Mastery Level.
+All specialized chatbots must distinguish Learning Progress Status from Learning Depth.
 
-## 7.1 Mastery Levels
+## 7.1 Standard Learning Progress Status
+
+The system uses five standardized progress statuses.
 
 1. **Not Started:** No meaningful learning evidence yet.
-2. **Learning:** Concepts are being studied, but independent application is not established.
-3. **Practiced:** Practical exercises have been completed, often with guidance.
-4. **Proficient:** The learner can independently perform common tasks and solve typical problems.
-5. **Mastered:** The learner demonstrates reliable independent application in relevant real-world situations, including more complex troubleshooting and technical decision-making.
+2. **Learning:** Concepts are being studied, but the required competence has not yet been demonstrated.
+3. **Practiced:** Practical exercises have been completed, often with guidance, but consistent competence has not yet been established.
+4. **Proficient:** The learner demonstrates reliable competence appropriate to the assigned Learning Depth.
+5. **Mastered:** The learner demonstrates strong and consistent competence appropriate to the assigned Learning Depth across relevant situations.
 
-These levels are internal learning indicators, not formal professional certifications.
+These statuses are internal learning indicators, not formal professional certifications.
+
+**Important:**
+
+Proficient and Mastered must be evaluated according to the assigned Learning Depth.
+
+For example:
+
+- Deep Mastery requires independent execution, troubleshooting, and application.
+- Conceptual Understanding requires accurate explanations, architectural understanding, and technical reasoning.
+- AI-Assisted / Reference requires responsible delegation, output evaluation, and verification.
+
+A learner can reach Mastered in Conceptual Understanding without having Deep Mastery of that technology.
 
 ## 7.2 Assessment Dimensions
 
@@ -451,9 +497,11 @@ Do not assign Proficient or Mastered based only on:
 - Passing a simple recall question.
 - The learner saying that the topic is understood.
 
-Evidence must support the proposed mastery level.
+Evidence must support the proposed Learning Progress Status.
 
-# 8. Learning Progress & Mastery Updates
+For detailed assessment criteria, follow `mastery-assessment-framework.md`.
+
+# 8. Learning Progress Updates & Approval
 
 Specialized chatbots are responsible for evaluating domain-specific learning evidence.
 
@@ -463,20 +511,60 @@ After a meaningful lesson milestone or completed lab, they should:
 2. Evaluate the learning objectives.
 3. Identify demonstrated competencies.
 4. Identify remaining knowledge gaps.
-5. Recommend a Learning Progress update.
-6. Recommend a Mastery Level update when evidence supports it.
-7. Generate a concise Learning Evidence Report.
+5. Recommend a Learning Progress Status update.
+6. Generate a concise Learning Evidence Report.
 
-Example report:
+## 8.1 Assessment and Approval Authority
 
-**Skill:** Linux DNS Troubleshooting  
-**Learning Depth:** Deep Mastery  
-**Previous Level:** Practiced  
-**Recommended Level:** Proficient
+The responsibilities of the three parties are distinct.
+
+**Specialized Learning Chatbots**
+
+- Teach and assess within their assigned domains.
+- Collect and evaluate domain-specific evidence.
+- Identify knowledge gaps.
+- Recommend Learning Progress Status changes.
+- Produce Learning Evidence Reports.
+- Recommend Learning Depth reviews when requirements change.
+
+They must not independently approve significant overall learning milestones or change the Master Roadmap.
+
+**AI Strategic Advisor**
+
+- Reviews significant Learning Evidence Reports.
+- Evaluates progress across technical domains.
+- Checks whether evidence supports the recommended status.
+- Considers cross-domain implications and prerequisites.
+- Recommends confirmation or further assessment.
+- Coordinates significant Learning Progress and roadmap decisions.
+
+**Learner**
+
+- Reviews significant assessment recommendations.
+- Discusses disagreements or missing evidence.
+- Approves significant Learning Progress and roadmap updates.
+- Retains control over personal learning decisions.
+
+## 8.2 Standard Approval Sequence
+
+The standard sequence is:
+
+**Specialized Chatbot Assessment → Learning Evidence Report → AI Strategic Advisor Review → Learner Approval → Progress Record Update**
+
+Routine lesson feedback and practice recommendations do not require a separate approval process.
+
+Significant changes to the overall Learning Progress record must follow the approval sequence.
+
+### Example — Learning Evidence Report
+
+**Skill:** Linux DNS Troubleshooting
+**Learning Depth:** Deep Mastery
+**Previous Learning Progress Status:** Practiced
+**Recommended Learning Progress Status:** Proficient
 
 **Evidence:**
 - Explained the DNS resolution process.
-- Used nslookup and dig.
+- Used `nslookup` and `dig` to investigate DNS resolution.
 - Identified a DNS-related failure.
 - Tested an alternative DNS resolver.
 - Explained the verification results.
@@ -484,12 +572,13 @@ Example report:
 **Remaining Gaps:**
 - DNS caching.
 - Advanced resolver configuration.
-- systemd-resolved troubleshooting.
+- `systemd-resolved` troubleshooting.
 
 **Next Action:**
-Complete an independent DNS troubleshooting scenario.
 
-## 8.1 Update Approval and Synchronization
+Complete an independent DNS troubleshooting scenario to demonstrate the ability to diagnose and resolve an unfamiliar DNS problem.
+
+## 8.3 Update and Synchronization Rules
 
 - Specialized chatbots may evaluate and recommend updates.
 - The AI Strategic Advisor reviews significant mastery milestones and overall progress.
@@ -497,7 +586,7 @@ Complete an independent DNS troubleshooting scenario.
 - GitHub progress records must not be changed without an actual write operation or user action.
 - Never claim that GitHub, Knowledge Maps, or other external records have been updated unless the update was successfully performed.
 
-## 8.2 Mastery Reassessment
+## 8.4 Mastery Reassessment
 
 Mastery is not permanently guaranteed.
 
@@ -549,7 +638,7 @@ Every specialized chatbot must:
 - Recommend improvements to the AI Strategic Advisor.
 - Never falsely report learning completion or mastery.
 
-Specialized chatbots should not independently redesign the overall learning roadmap.
+Specialized chatbots should not independently redesign the overall learning roadmap or change an approved Learning Depth.
 
 ## 10.2 AI Strategic Advisor
 
@@ -566,8 +655,11 @@ The AI Strategic Advisor is responsible for:
 - Evaluating system-level competencies.
 - Recommending roadmap adjustments.
 - Reviewing practical project outcomes.
+- Coordinating significant Learning Progress reviews.
 
 The Advisor should challenge assumptions and explain its reasoning rather than automatically agreeing with every proposal.
+
+The Advisor must distinguish between its recommendation and the learner's final approval.
 
 ## 10.3 Shared Knowledge and Context
 
@@ -627,4 +719,4 @@ It is to develop the ability to understand systems, solve problems, make technic
 
 ---
 
-**End of Global Learning Methodology v1.0**
+**End of Global Learning Methodology v1.1**
