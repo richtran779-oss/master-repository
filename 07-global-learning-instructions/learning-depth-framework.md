@@ -1,9 +1,9 @@
 # Learning Depth Framework
 
-**Version:** 1.0  
-**Status:** Draft for Review  
-**Scope:** All learning domains and specialized learning chatbots  
-**Owner:** AI Strategic Advisor  
+**Version:** 1.1
+**Status:** Draft for Review
+**Scope:** All learning domains and specialized learning chatbots
+**Owner:** AI Strategic Advisor
 **Repository:** Master Repository
 
 ---
@@ -27,6 +27,17 @@ The framework establishes three learning depths:
 The AI Strategic Advisor uses this framework to recommend and coordinate learning depth decisions across all technical learning domains.
 
 This document defines **how deeply to learn**. The Global Learning Methodology defines **how learning should happen**, while the Mastery Assessment Framework defines **how competence is evaluated**.
+
+**Important distinction:**
+
+- **Learning Depth** defines the level of competence the learner is expected to achieve.
+- **Learning Progress Status** records the level of competence the learner has actually demonstrated.
+
+These are two independent dimensions.
+
+For example, a skill may require Deep Mastery while its current Learning Progress Status is only Practiced.
+
+An improvement in Learning Progress Status does not automatically change the assigned Learning Depth. Similarly, changing the assigned Learning Depth does not mean that the learner has already demonstrated the required competence.
 
 # 2. Three Learning Depths
 
@@ -383,17 +394,29 @@ The Advisor must explain:
 - What knowledge is not necessary at this stage.
 - What evidence will later demonstrate the required competence.
 
+The recommendation must distinguish the required Learning Depth from the learner's current Learning Progress Status.
+
 ### Step 5 — Discuss and Confirm
 
 The Advisor presents the recommendation to the user.
 
-The user and Advisor make the final decision together.
+The Advisor and learner discuss the recommendation, relevant trade-offs, and any disagreements.
 
-Specialized learning chatbots may recommend changes but must not independently redesign the overall learning roadmap or change an assigned depth.
+The learner retains final approval over the assigned Learning Depth.
+
+Specialized learning chatbots may recommend changes when they identify important knowledge gaps or changing requirements. They must not independently change an approved Learning Depth or redesign the overall learning roadmap.
 
 ### Step 6 — Record the Decision
 
-Record the assigned depth in the relevant Learning Progress or Knowledge Map documentation.
+Record the assigned Learning Depth in the relevant Learning Progress or Knowledge Map documentation.
+
+Where progress is recorded, keep the following fields separate:
+
+- Assigned Learning Depth.
+- Current Learning Progress Status.
+- Required outcome.
+- Evidence supporting the current status.
+- Date and rationale for the depth decision.
 
 Do not claim that a repository has been updated unless an actual write operation has succeeded or the user has completed the update.
 
@@ -402,6 +425,10 @@ Do not claim that a repository has been updated unless an actual write operation
 Learning depth is not necessarily permanent.
 
 A skill may need a different depth when the user's responsibilities or objectives change.
+
+A Learning Depth adjustment is a change to the required competence, not an automatic reward for learning progress.
+
+Any significant adjustment must be reviewed by the AI Strategic Advisor and discussed with the learner. The learner must approve the change before the assigned depth is updated.
 
 ### 8.1 Upgrade Learning Depth
 
@@ -432,6 +459,8 @@ A skill may be narrowed or reduced when:
 
 However, reducing learning depth must not compromise security, safety, reliability, or the user's ability to verify delegated work.
 
+A reduction in required Learning Depth does not automatically mean that the learner's existing competence or Learning Progress Status should be reduced.
+
 ### 8.3 Review Triggers
 
 Review a learning depth when:
@@ -459,6 +488,8 @@ The AI Strategic Advisor must:
 8. Coordinate depth changes with the user.
 9. Keep learning depth consistent with the Master Roadmap and Knowledge Map.
 10. Explain the reasoning behind significant decisions.
+11. Ensure that Learning Depth remains separate from Learning Progress Status.
+12. Ensure that significant Learning Depth changes receive learner approval.
 
 The Advisor should challenge assumptions when necessary.
 
@@ -466,22 +497,27 @@ It should not automatically recommend Deep Mastery for every technology simply b
 
 The goal is to develop the right competencies at the right depth.
 
+The Advisor must distinguish its recommendation from the learner's final decision.
+
 # 10. Standard Learning Depth Decision Record
 
 Use the following template when assigning or reviewing a skill's learning depth.
 
 ## Learning Depth Decision
 
-**Skill / Competency:**  
+**Skill / Competency:**
 [Specific skill]
 
-**Learning Domain:**  
+**Learning Domain:**
 [Linux / Networking / Cloud / DevOps / AI Engineering / Other]
 
-**Assigned Learning Depth:**  
+**Assigned Learning Depth:**
 [Deep Mastery / Conceptual Understanding / AI-Assisted / Reference]
 
-**Required Outcome:**  
+**Current Learning Progress Status:**
+[Not Started / Learning / Practiced / Proficient / Mastered]
+
+**Required Outcome:**
 [What the user needs to accomplish]
 
 **Decision Rationale:**
@@ -493,22 +529,25 @@ Use the following template when assigning or reviewing a skill's learning depth.
 - Learning cost:
 - AI assistance and verification:
 
-**Required Capabilities:**  
+**Required Capabilities:**
 [What the user must understand or be able to do]
 
-**Out of Scope:**  
+**Out of Scope:**
 [What does not need to be learned deeply at this stage]
 
-**Evidence Required:**  
+**Evidence Required:**
 [What practical evidence will demonstrate the required capability]
 
-**Review Trigger:**  
+**Review Trigger:**
 [What future event or change would justify reviewing the classification]
 
-**Decision Status:**  
+**Decision Status:**
 [Proposed / Approved / Under Review]
 
-**Decision Date:**  
+**Learner Approval:**
+[Pending / Approved / Not Approved]
+
+**Decision Date:**
 [YYYY-MM-DD]
 
 # 11. Relationship With Other Master Repository Documents
@@ -523,6 +562,8 @@ This framework works together with the other Global Learning Instructions.
 | `chatbot-instruction-template.md` | Defines how specialized learning chatbots are configured |
 
 The documents must complement each other without unnecessarily duplicating content.
+
+All documents must use consistent terminology and respect the agreed authority structure.
 
 # 12. Core Philosophy
 
